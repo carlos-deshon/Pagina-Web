@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NETWAVE INGENIERÍA | Ingeniería Telemática</title>
+
+  <!-- ── FUENTES ── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+  <!-- ── ESTILOS ── -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- LÍNEA DE ESCANEO ANIMADA -->
+  <div class="scan-line"></div>
+
+  <!-- CURSOR PERSONALIZADO -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ══════════════════════════════════════════════
+       NAVEGACIÓN
+  ══════════════════════════════════════════════ -->
+  <nav>
+    <a href="#inicio" class="logo">
+      <div class="logo-icon">
+        <svg viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="21" cy="21" r="20" stroke="#00d4ff" stroke-width="1.5" opacity="0.4"/>
+          <path d="M8 21 Q14 10 21 21 Q28 32 34 21" stroke="#00d4ff" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <circle cx="21" cy="21" r="3" fill="#00d4ff"/>
+          <circle cx="8"  cy="21" r="2" fill="#0066ff"/>
+          <circle cx="34" cy="21" r="2" fill="#0066ff"/>
+        </svg>
+      </div>
+      <div class="logo-text">
+        <span class="brand">NETWAVE</span>
+        <span class="sub">INGENIERÍA</span>
+      </div>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#horarios">Horarios</a></li>
+      <li><a href="#contacto" class="nav-cta">Contactar</a></li>
+    </ul>
+
+    <button class="hamburger" id="menuBtn" aria-label="Menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- MENÚ MÓVIL -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#inicio"   onclick="closeMobile()">Inicio</a>
+    <a href="#servicios" onclick="closeMobile()">Servicios</a>
+    <a href="#nosotros"  onclick="closeMobile()">Nosotros</a>
+    <a href="#horarios"  onclick="closeMobile()">Horarios</a>
+    <a href="#contacto"  onclick="closeMobile()">Contactar</a>
+  </div>
+
+
+  <!-- ══════════════════════════════════════════════
+       HERO / PORTADA
+  ══════════════════════════════════════════════ -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <div class="ring"></div>
+      <div class="ring"></div>
+      <div class="ring"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-tag">INGENIERÍA TELEMÁTICA · NICARAGUA</div>
+
+      <h1>
+        <span class="line1">SOLUCIONES</span>
+        <span class="line2">TECNOLÓGICAS</span>
+        <span class="line3">AVANZADAS</span>
+      </h1>
+
+      <p class="hero-desc">
+        Conectamos el futuro de tu empresa con infraestructura de telecomunicaciones,
+        redes seguras, software y diseño digital de alto nivel.
+      </p>
+
+      <div class="hero-btns">
+        <a href="#servicios" class="btn-primary">
+          <span>Ver Servicios</span>
+          <span>→</span>
+        </a>
+        <a href="https://wa.me/50584118505?text=Hola%2C%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20sus%20servicios%20de%20NETWAVE%20INGENIER%C3%8DA"
+           target="_blank" class="btn-secondary">
+          <span>💬</span>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-num">8+</div>
+          <div class="stat-label">Servicios</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">24/6</div>
+          <div class="stat-label">Soporte</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Profesional</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════
+       SERVICIOS
+  ══════════════════════════════════════════════ -->
+  <section id="servicios">
+    <div class="section-header reveal">
+      <span class="section-tag">// Lo que hacemos</span>
+      <h2 class="section-title">NUESTROS <span>SERVICIOS</span></h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- 1. Telecomunicaciones HFC / GPON -->
+      <div class="service-card reveal">
+        <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=600&q=80"
+             alt="Telecomunicaciones HFC GPON" class="service-img">
+        <span class="service-icon">📡</span>
+        <div class="service-name">TELECOMUNICACIONES</div>
+        <p class="service-desc">
+          Diseño, instalación y mantenimiento de redes HFC (Híbrido Fibra-Coaxial) y GPON
+          (Gigabit Passive Optical Network). Soluciones de última milla para proveedores
+          de internet y empresas.
+        </p>
+        <div class="service-tags">
+          <span class="tag">HFC</span>
+          <span class="tag">GPON</span>
+          <span class="tag">Fibra Óptica</span>
+          <span class="tag">FTTH</span>
+        </div>
+      </div>
+
+      <!-- 2. Software -->
+      <div class="service-card reveal">
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600&q=80"
+             alt="Desarrollo de Software" class="service-img">
+        <span class="service-icon">💻</span>
+        <div class="service-name">DESARROLLO DE SOFTWARE</div>
+        <p class="service-desc">
+          Desarrollo de aplicaciones web y móviles a medida, sistemas de gestión
+          empresarial (ERP/CRM), automatización de procesos e integración de APIs para
+          maximizar la eficiencia de tu negocio.
+        </p>
+        <div class="service-tags">
+          <span class="tag">Aplicaciones Web</span>
+          <span class="tag">ERP/CRM</span>
+          <span class="tag">APIs</span>
+          <span class="tag">Automatización</span>
+        </div>
+      </div>
+
+      <!-- 3. Seguridad en Redes -->
+      <div class="service-card reveal">
+        <img src="https://images.unsplash.com/photo-1510511459019-5dda7724fd87?w=600&q=80"
+             alt="Seguridad en Redes" class="service-img">
+        <span class="service-icon">🔒</span>
+        <div class="service-name">SEGURIDAD EN REDES</div>
+        <p class="service-desc">
+          Protección avanzada de infraestructura de red mediante firewalls, VPNs,
+          auditorías de seguridad, detección de intrusos y planes de respuesta ante
+          incidentes cibernéticos.
+        </p>
+        <div class="service-tags">
+          <span class="tag">Firewall</span>
+          <span class="tag">VPN</span>
+          <span class="tag">Auditoría</span>
+          <span class="tag">IDS/IPS</span>
+        </div>
+      </div>
+
+      <!-- 4. Diseño Web -->
+      <div class="service-card reveal">
+        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&q=80"
+             alt="Diseño Web para Empresas" class="service-img">
+        <span class="service-icon">🌐</span>
+        <div class="service-name">DISEÑO WEB EMPRESARIAL</div>
+        <p class="service-desc">
+          Creación de páginas web profesionales y responsivas para empresas y negocios.
+          Diseño moderno, optimización SEO, e-commerce y estrategias digitales que
+          generan resultados.
+        </p>
+        <div class="service-tags">
+          <span class="tag">Responsive</span>
+          <span class="tag">SEO</span>
+          <span class="tag">E-commerce</span>
+          <span class="tag">Landing Pages</span>
+        </div>
+      </div>
+
+      <!-- 5. Diseño Gráfico -->
+      <div class="service-card reveal">
+        <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=600&q=80"
+             alt="Diseño Gráfico" class="service-img">
+        <span class="service-icon">🎨</span>
+        <div class="service-name">DISEÑO GRÁFICO</div>
+        <p class="service-desc">
+          Identidad corporativa, logotipos, branding, material publicitario digital e
+          impreso. Creamos la imagen visual que diferencia tu marca y conecta con tu
+          público objetivo.
+        </p>
+        <div class="service-tags">
+          <span class="tag">Branding</span>
+          <span class="tag">Logotipos</span>
+          <span class="tag">Identidad Visual</span>
+          <span class="tag">Material Digital</span>
+        </div>
+      </div>
+
+      <!-- 6. CCTV -->
+      <div class="service-card reveal">
+        <img src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?w=600&q=80"
+             alt="CCTV Videovigilancia" class="service-img">
+        <span class="service-icon">📷</span>
+        <div class="service-name">CCTV Y VIDEOVIGILANCIA</div>
+        <p class="service-desc">
+          Instalación y configuración de sistemas de videovigilancia IP, cámaras domo y
+          PTZ, DVR/NVR, monitoreo remoto y sistemas de alarma para hogares y empresas.
+        </p>
+        <div class="service-tags">
+          <span class="tag">Cámaras IP</span>
+          <span class="tag">NVR/DVR</span>
+          <span class="tag">Monitoreo 24/7</span>
+          <span class="tag">Acceso Remoto</span>
+        </div>
+      </div>
+
+      <!-- 7. Infraestructura TIC -->
+      <div class="service-card reveal">
+        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=80"
+             alt="Infraestructura TIC" class="service-img">
+        <span class="service-icon">🏗️</span>
+        <div class="service-name">INFRAESTRUCTURA TIC</div>
+        <p class="service-desc">
+          Diseño e implementación de infraestructura tecnológica: centros de datos,
+          cableado estructurado Cat5e/Cat6/Cat6A, racks, UPS, switching/routing y redes
+          Wi-Fi corporativas.
+        </p>
+        <div class="service-tags">
+          <span class="tag">Cableado Estructurado</span>
+          <span class="tag">Data Center</span>
+          <span class="tag">Wi-Fi Corporativo</span>
+          <span class="tag">Cloud</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════
+       NOSOTROS
+  ══════════════════════════════════════════════ -->
+  <section class="about-section" id="nosotros">
+    <div class="about-grid">
+
+      <!-- Imagen -->
+      <div class="about-visual reveal">
+        <div class="about-img-frame">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80"
+               alt="Ingeniería Telemática NETWAVE">
+        </div>
+        <div class="about-badge">
+          <span class="num">5+</span>
+          <span class="lbl">Años de<br>experiencia</span>
+        </div>
+      </div>
+
+      <!-- Texto -->
+      <div class="about-content reveal">
+        <span class="section-tag">// Quiénes somos</span>
+        <h2>EXPERTOS EN <span>TECNOLOGÍA</span><br>A TU SERVICIO</h2>
+        <p>
+          <strong>NETWAVE INGENIERÍA</strong> es una empresa de ingeniería telemática
+          comprometida con brindar soluciones tecnológicas de alta calidad en Nicaragua
+          y la región centroamericana.
+        </p>
+        <p>
+          Especializados en telecomunicaciones, redes, seguridad informática y desarrollo
+          digital. Cada proyecto es ejecutado con los más altos estándares profesionales.
+        </p>
+
+        <div class="about-skills">
+          <div class="skill-bar">
+            <div class="skill-info">
+              <span>Telecomunicaciones HFC/GPON</span><span>95%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" style="width:95%"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-info">
+              <span>Seguridad en Redes</span><span>92%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" style="width:92%"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-info">
+              <span>Infraestructura TIC</span><span>90%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" style="width:90%"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-info">
+              <span>Desarrollo Software / Web</span><span>88%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" style="width:88%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════
+       HORARIOS
+  ══════════════════════════════════════════════ -->
+  <section id="horarios">
+    <div class="section-header reveal">
+      <span class="section-tag">// Disponibilidad</span>
+      <h2 class="section-title">DÍAS Y <span>HORARIOS</span></h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="schedule-grid reveal">
+      <div class="day-card active">
+        <div class="day-name">LUN</div>
+        <div class="day-hours">08:00<br>—<br>18:00</div>
+        <div class="day-status">✓ Disponible</div>
+      </div>
+      <div class="day-card active">
+        <div class="day-name">MAR</div>
+        <div class="day-hours">08:00<br>—<br>18:00</div>
+        <div class="day-status">✓ Disponible</div>
+      </div>
+      <div class="day-card active">
+        <div class="day-name">MIÉ</div>
+        <div class="day-hours">08:00<br>—<br>18:00</div>
+        <div class="day-status">✓ Disponible</div>
+      </div>
+      <div class="day-card active">
+        <div class="day-name">JUE</div>
+        <div class="day-hours">08:00<br>—<br>18:00</div>
+        <div class="day-status">✓ Disponible</div>
+      </div>
+      <div class="day-card active">
+        <div class="day-name">VIE</div>
+        <div class="day-hours">08:00<br>—<br>18:00</div>
+        <div class="day-status">✓ Disponible</div>
+      </div>
+      <div class="day-card inactive">
+        <div class="day-name">SÁB</div>
+        <div class="day-hours"></div>
+        <div class="day-status">No Disponible</div>
+      </div>
+      <div class="day-card active">
+        <div class="day-name">DOM</div>
+        <div class="day-hours">08:00<br>—<br>14:00</div>
+        <div class="day-status">✓ disponible</div>
+      </div>
+    </div>
+
+    <div class="schedule-note reveal">
+      <span class="icon">⚡</span>
+      <div>
+        <strong>Atención de emergencias</strong> · Para casos urgentes fuera del horario
+        laboral, contáctenos por WhatsApp y le responderemos a la brevedad posible.
+        Servicios de mantenimiento preventivo bajo cita previa.
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════
+       CONTACTO / WHATSAPP
+  ══════════════════════════════════════════════ -->
+  <section class="contact-section" id="contacto">
+    <div class="section-header reveal">
+      <span class="section-tag">// Escríbenos</span>
+      <h2 class="section-title">CONTÁCTENOS POR <span>WHATSAPP</span></h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="whatsapp-card reveal">
+      <span class="wa-icon">💬</span>
+      <h3>¡HABLEMOS DE TU PROYECTO!</h3>
+      <p>
+        ¿Necesitas asesoría en telecomunicaciones, redes, seguridad o diseño digital?<br>
+        Escríbenos directamente y con gusto te atendemos.
+      </p>
+      <span class="wa-number">📞 +505 8411-8505</span>
+      <br>
+      <a href="https://wa.me/50584118505?text=Hola%2C%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20los%20servicios%20de%20NETWAVE%20INGENIER%C3%8DA.%20Quisiera%20recibir%20m%C3%A1s%20informaci%C3%B3n."
+         target="_blank" class="btn-whatsapp">
+        <span>💬</span> Iniciar Conversación en WhatsApp
+      </a>
+      <br><br>
+      <p style="font-size:0.8rem; color:var(--text-dim); margin:0;">
+        Lunes a Viernes: 8:00 AM – 6:00 PM &nbsp;|&nbsp; Domingo: 8:00 AM – 2:00 PM<br>
+        Chinandega, Nicaragua
+      </p>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-copy">
+        © 2026 <strong>NETWAVE INGENIERÍA</strong> — Todos los derechos reservados.<br>
+        <span style="font-size:0.7rem">Ingeniería Telemática · Chinandega, Nicaragua</span>
+      </div>
+      <div class="footer-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ── BOTÓN FLOTANTE WHATSAPP ── -->
+  <a href="https://wa.me/50584118505?text=Hola%2C%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20los%20servicios%20de%20NETWAVE%20INGENIER%C3%8DA."
+     target="_blank" class="wa-float">
+    <span>💬</span>
+    <span class="wa-float-tooltip">Escríbenos por WhatsApp</span>
+  </a>
+
+
+  <!-- ── JAVASCRIPT ── (al final del body para mejor rendimiento) -->
+  <script src="scripts.js"></script>
+
+</body>
+</html>
